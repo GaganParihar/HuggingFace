@@ -1,0 +1,39 @@
+    python sentiment.py
+
+Sentence: I love learning artificial intelligence.
+Prediction: POSITIVE
+Confidence: 0.99951171875
+
+Sentence: This course is very helpful.
+Prediction: POSITIVE
+Confidence: 0.9997082352638245
+
+Sentence: I hate waiting for slow computers.
+Prediction: NEGATIVE
+Confidence: 0.9783046245574951
+
+Sentence: Agentic AI is interesting.
+Prediction: POSITIVE
+Confidence: 0.9993758797645569
+
+
+
+    python tokenizer.py
+
+Original Text: I am learning Agentic AI.
+Tokens: ['i', 'am', 'learning', 'agent', '##ic', 'ai', '.']
+Token IDs: [1045, 2572, 4083, 4005, 2594, 9932, 1012]
+
+Input IDs:
+tensor([[ 101, 1045, 2572, 4083, 4005, 2594, 9932, 1012,  102]])
+
+Attention Mask:
+tensor([[1, 1, 1, 1, 1, 1, 1, 1, 1]])
+
+
+
+    python text_generation.py
+
+Artificial Intelligence will transform the world, from a giant, self consuming machine with a brain that can do all of its thoughts and emotions to a machine that can do anything it wants.
+
+In a statement, IBM said AI will replace humans as "the most important and effective human-centered, collaborative, and transformative technology
